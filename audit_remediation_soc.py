@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
 Script d'Audit de Conformite et de Reponse a Incident (Srv-Prod-01)
-Auteur : Anthony Mangin
+Auteur : Anthony
 """
 import os, sys, socket, hashlib
 from datetime import datetime
 
 # --- ELEMENTS D'INVESTIGATION ---
-ip_attaquant = "185.199.108.42"
+ip_attaquant = "192.0.2.0/24"
 compte_compromis = "svc_deploy"
 mdp_casse = "bastion2026"
 code_api_extrait = "API-PROD-9941"
@@ -43,7 +43,7 @@ def generer_livrables():
     rapport = f"""# Rapport d'Investigation SOC & Durcissement Systeme (Srv-Prod-01)
 
 **Date de l'audit :** {date_str}  
-**Analyste :** Anthony Mangin  
+**Analyste :** Anthony  
 **Environnement :** Kali Linux / Serveur Linux Debian (`Srv-Prod-01`)  
 **Statut :** Intrusion contenue, ecouteurs clandestins neutralises et systeme durci.
 
