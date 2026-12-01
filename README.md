@@ -1,7 +1,7 @@
 # Rapport d'Investigation SOC & Durcissement Systeme (Srv-Prod-01)
 
 **Date de l'audit :** 2026-11-20 17:16  
-**Analyste :** Anthony Mangin  
+**Analyste :** Anthony 
 **Environnement :** Kali Linux / Serveur Linux Debian (`Srv-Prod-01`)  
 **Statut :** Intrusion contenue, ecouteurs clandestins neutralises et systeme durci.
 
