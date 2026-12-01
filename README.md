@@ -6,7 +6,7 @@
 **Statut :** Intrusion contenue, ecouteurs clandestins neutralises et systeme durci.
 
 ## 1. Synthese de l'Incident
-L'analyse des journaux HTTP a mis en evidence une injection SQL (`UNION_SELECT`) aboutie (HTTP 200) depuis l'adresse IP `185.199.108.42`, suivie de l'exposition de services locaux sur les ports TCP `13022` et `13080` et de la compromission du compte `svc_deploy`.
+L'analyse des journaux HTTP a mis en evidence une injection SQL (`UNION_SELECT`) aboutie (HTTP 200) depuis l'adresse IP `192.0.2.0/24`, suivie de l'exposition de services locaux sur les ports TCP `13022` et `13080` et de la compromission du compte `svc_deploy`.
 
 ## 2. Demarche d'Investigation & Remediation
 - Analyse des journaux d'acces et identification des activites malveillantes (`401`, `403`, `404`, `200`).
