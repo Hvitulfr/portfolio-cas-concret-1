@@ -1,4 +1,4 @@
-# Rapport d'Investigation SOC & Durcissement Systeme (Srv-Prod-01)
+# Rapport d'Investigation SOC & Durcissement Systeme (Srv-Prod-01) > Scénario d'entraînement généré par IA, résolu par moi dans un environnement de lab
 
 **Date de l'audit :** 2026-11-20 17:16  
 **Analyste :** Anthony       
